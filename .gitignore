@@ -1,0 +1,4 @@
+upload/
+src/build/
+__pycache__/
+*.pyc
