@@ -6,37 +6,15 @@
     {
       "id": "0x000000E8",
       "name": "R-Design Home",
-      "version": "0.3.0",
-      "versionCode": 300,
-      "summary": "R-Design Home: Dashboard mit manuellem Fahrzeugdatencheck. Keine Live-Gauges.",
+      "version": "0.4.0",
+      "versionCode": 400,
+      "summary": "R-Design Home: Dashboard mit gezieltem, manuellem CarSignal-Datencheck. Keine Live-Gauges.",
       "author": "SPA R-Design Lab",
-      "url": "packages/0x000000E8-0.3.0.zip",
-      "size": 1941142,
-      "sha256": "7746c5f373488d7ab792ccfe5a362cc00804531883c4693cf7f587a5ddfcfbd7",
+      "url": "0x000000E8-0.4.0.zip",
+      "size": 1943376,
+      "sha256": "d003c57f8b5f5aa0e30c6d221229380d705008bda02ef40044973d2903228159",
       "ihu": [
         "3.2"
-      ],
-      "versions": [
-        {
-          "version": "0.2.0",
-          "versionCode": 200,
-          "url": "packages/0x000000E8-0.2.0.zip",
-          "size": 1936784,
-          "sha256": "f08f687ec12ef946f98cfc844cced78ac7a4ed3bc5715998f212b2472015f2b3",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.1.0",
-          "versionCode": 100,
-          "url": "packages/0x000000E8-0.1.0.zip",
-          "size": 1935959,
-          "sha256": "466df7806d187df67b21af1a07d81e8095f5232e7c2092c0ceee680a0c8f0b5b",
-          "ihu": [
-            "3.2"
-          ]
-        }
       ]
     }
   ]
