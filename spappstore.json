@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "name": "SPA R-Design Lab",
+  "discoverable": false,
+  "apps": [
+    {
+      "id": "0x000000E8",
+      "name": "R-Design Home",
+      "version": "0.6.0",
+      "versionCode": 600,
+      "summary": "R-Design Home: Dashboard mit manuell gelesener, am Bordcomputer abgeglichener Restreichweite.",
+      "author": "SPA R-Design Lab",
+      "url": "packages/0x000000E8-0.6.0.zip",
+      "size": 1943907,
+      "sha256": "a8d7aa2342c95681d02b86eed2de4600c02702d10309e75c7f775866111e16ea",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}
