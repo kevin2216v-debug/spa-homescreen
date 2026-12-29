@@ -6,17 +6,27 @@
     {
       "id": "0x000000E8",
       "name": "R-Design Home",
-      "version": "0.2.0",
-      "versionCode": 200,
-      "summary": "R-Design Home: Tacho, Drehzahlmesser, Fahrzeug und Wetter. Offline-Demo.",
+      "version": "0.3.0",
+      "versionCode": 300,
+      "summary": "R-Design Home: Dashboard mit manuellem Fahrzeugdatencheck. Keine Live-Gauges.",
       "author": "SPA R-Design Lab",
-      "url": "packages/0x000000E8-0.2.0.zip",
-      "size": 1936784,
-      "sha256": "f08f687ec12ef946f98cfc844cced78ac7a4ed3bc5715998f212b2472015f2b3",
+      "url": "packages/0x000000E8-0.3.0.zip",
+      "size": 1941142,
+      "sha256": "7746c5f373488d7ab792ccfe5a362cc00804531883c4693cf7f587a5ddfcfbd7",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.2.0",
+          "versionCode": 200,
+          "url": "packages/0x000000E8-0.2.0.zip",
+          "size": 1936784,
+          "sha256": "f08f687ec12ef946f98cfc844cced78ac7a4ed3bc5715998f212b2472015f2b3",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.0",
           "versionCode": 100,
