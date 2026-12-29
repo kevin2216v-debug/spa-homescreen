@@ -1,0 +1,113 @@
+{
+  "format": 1,
+  "name": "SPA R-Design Lab",
+  "discoverable": false,
+  "apps": [
+    {
+      "id": "0x000000E8",
+      "name": "R-Design Home",
+      "version": "0.10.0",
+      "versionCode": 1000,
+      "summary": "R-Design Home: Dashboard mit Reichweite, unbestätigtem Tank-Testwert und fünf Türzuständen (manuell, P).",
+      "author": "SPA R-Design Lab",
+      "url": "packages/0x000000E8-0.10.0.zip",
+      "size": 1947346,
+      "sha256": "b7f0f056543de3bf994b59a01e59fd0294a683dff39ec25b1d07605bd41e5001",
+      "ihu": [
+        "3.2"
+      ],
+      "versions": [
+        {
+          "version": "0.9.0",
+          "versionCode": 900,
+          "url": "packages/0x000000E8-0.9.0.zip",
+          "size": 1946989,
+          "sha256": "c8b8fd4193781e15f278cc80eae1343b35a1133c831844b0ee6229f483efa0e5",
+          "ihu": [
+            "3.2"
+          ]
+        },
+        {
+          "version": "0.8.0",
+          "versionCode": 800,
+          "url": "packages/0x000000E8-0.8.0.zip",
+          "size": 1945735,
+          "sha256": "dc795715f50f96dd5bc34bfb26dfcbef3deb83e1e4da8d8c04d4394a219742de",
+          "ihu": [
+            "3.2"
+          ]
+        },
+        {
+          "version": "0.7.0",
+          "versionCode": 700,
+          "url": "packages/0x000000E8-0.7.0.zip",
+          "size": 1946590,
+          "sha256": "1d3a42dfa19c645ad84f53886d0be124519f4ad35ee684b8c127a1de4a4fdbd2",
+          "ihu": [
+            "3.2"
+          ]
+        },
+        {
+          "version": "0.6.0",
+          "versionCode": 600,
+          "url": "packages/0x000000E8-0.6.0.zip",
+          "size": 1943907,
+          "sha256": "a8d7aa2342c95681d02b86eed2de4600c02702d10309e75c7f775866111e16ea",
+          "ihu": [
+            "3.2"
+          ]
+        },
+        {
+          "version": "0.5.0",
+          "versionCode": 500,
+          "url": "packages/0x000000E8-0.5.0.zip",
+          "size": 1943958,
+          "sha256": "37d5ad7df3eced78ad7997a5c8e5abd51e105e53bcc6be6fee33d2d2395d742e",
+          "ihu": [
+            "3.2"
+          ]
+        },
+        {
+          "version": "0.4.0",
+          "versionCode": 400,
+          "url": "packages/0x000000E8-0.4.0.zip",
+          "size": 1943376,
+          "sha256": "d003c57f8b5f5aa0e30c6d221229380d705008bda02ef40044973d2903228159",
+          "ihu": [
+            "3.2"
+          ]
+        },
+        {
+          "version": "0.3.0",
+          "versionCode": 300,
+          "url": "packages/0x000000E8-0.3.0.zip",
+          "size": 1941142,
+          "sha256": "7746c5f373488d7ab792ccfe5a362cc00804531883c4693cf7f587a5ddfcfbd7",
+          "ihu": [
+            "3.2"
+          ]
+        },
+        {
+          "version": "0.2.0",
+          "versionCode": 200,
+          "url": "packages/0x000000E8-0.2.0.zip",
+          "size": 1936784,
+          "sha256": "f08f687ec12ef946f98cfc844cced78ac7a4ed3bc5715998f212b2472015f2b3",
+          "ihu": [
+            "3.2"
+          ]
+        },
+        {
+          "version": "0.1.0",
+          "versionCode": 100,
+          "url": "packages/0x000000E8-0.1.0.zip",
+          "size": 1935959,
+          "sha256": "466df7806d187df67b21af1a07d81e8095f5232e7c2092c0ceee680a0c8f0b5b",
+          "ihu": [
+            "3.2"
+          ]
+        }
+      ]
+    }
+  ]
+}
